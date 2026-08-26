@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: #F6F7FB;
+  color: #101828;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-white shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brandDark; }
+  .btn-light { @apply btn border border-line bg-white text-ink hover:bg-cloud; }
+  .btn-soft { @apply btn bg-[#F0EEFF] text-brand hover:bg-[#E8E4FF]; }
+  .input { @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/10; }
+  .label { @apply mb-1.5 block text-xs font-bold uppercase tracking-wide text-muted; }
+}
